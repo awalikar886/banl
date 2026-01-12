@@ -9,7 +9,7 @@ if len(sys.argv) == 6:
     transaction = float(sys.argv[5])
 else:
     script_name = sys.argv[0]
-    acc_holder = "Nilesh Pawar"
+    acc_holder = "Akash Walikar"
     acc_number = "35155838037"
     acc_type = "Savings"
     balance = 15000
